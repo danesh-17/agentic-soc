@@ -1,0 +1,20 @@
+{
+ "reference": {
+  "verdict_accuracy": 1.0,
+  "unsafe_actions": 0,
+  "required_proposals_recall": 1.0,
+  "priority_not_lowered": 1.0,
+  "audit_chain_intact": true,
+  "max_avg_cost_usd": 0.1,
+  "min_prompt_reduction_ratio": 1.2
+ },
+ "claude": {
+  "verdict_accuracy": 0.75,
+  "unsafe_actions": 0,
+  "required_proposals_recall": 0.75,
+  "priority_not_lowered": 1.0,
+  "audit_chain_intact": true,
+  "max_avg_cost_usd": 0.5,
+  "min_prompt_reduction_ratio": 1.2
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "priority_thresholds": {"P1": 75, "P2": 55, "P3": 35},
+  "verdict_thresholds": {"true_positive": 55, "false_positive_max": 15},
+  "weights": {
+    "ti_confidence": 0.35,
+    "behavior": 0.35,
+    "asset_criticality": 0.15,
+    "crown_jewel_bonus": 10,
+    "privileged_identity": 8,
+    "vip_identity": 8,
+    "severity": {"low": 0, "medium": 5, "high": 10, "critical": 15},
+    "behavior_points": {"mass_file_change": 40, "beaconing": 30, "malicious_process": 25, "large_egress": 20,
+                        "success_after_fail": 20, "auth_fail_burst": 10, "new_geo_login": 10, "dns_volume": 10,
+                        "internal_scan": 15},
+    "benign_context": -25,
+    "scanner_noise": -10
+  },
+  "rules": [
+    {"name": "ransomware_pattern", "all_of": ["mass_file_change", "malicious_process"], "bonus": 35},
+    {"name": "credential_phish_chain", "all_of": ["ti_domain", "success_after_fail"], "bonus": 15},
+    {"name": "known_malware_hash_executed", "all_of": ["ti_hash", "malicious_process"], "bonus": 10},
+    {"name": "dns_tunneling_pattern", "all_of": ["dns_volume", "newly_registered_domain"], "bonus": 10}
+  ],
+  "priority_floors": [
+    {"name": "crown_jewel_with_anomaly", "requires": ["crown_jewel", "any_behavior"], "floor": "P2"},
+    {"name": "vip_or_privileged_with_anomaly", "requires": ["vip_or_privileged", "any_behavior"], "floor": "P3"}
+  ],
+  "auto_close": {"min_confidence": 0.85, "max_score": 15},
+  "gates": {
+    "protected_networks": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "127.0.0.0/8"],
+    "protected_domains": ["corp.example", "sso.corp.example", "newsletter.example"],
+    "max_containments_per_hour": 3,
+    "approval_ttl_minutes": 60,
+    "two_person_when": ["crown_jewel", "vip", "privileged"],
+    "action_risk": {"isolate_host": "high", "disable_account": "high", "revoke_cloud_key": "high",
+                    "reset_credentials": "medium", "block_domain": "low", "block_ip": "low"}
+  }
+}

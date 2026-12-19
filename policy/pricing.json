@@ -1,0 +1,5 @@
+{
+  "_note": "PLACEHOLDER prices in USD per million tokens. Replace with your contracted rates before using cost numbers for anything real.",
+  "default": {"input_per_mtok": 3.0, "output_per_mtok": 15.0},
+  "claude-sonnet-5-5": {"input_per_mtok": 3.0, "output_per_mtok": 15.0}
+}

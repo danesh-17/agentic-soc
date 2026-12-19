@@ -1,0 +1,30 @@
+[
+ {
+  "id": "jsmith",
+  "kind": "employee",
+  "department": "sales",
+  "privileged": false,
+  "vip": false
+ },
+ {
+  "id": "ceo-lee",
+  "kind": "employee",
+  "department": "executive",
+  "privileged": false,
+  "vip": true
+ },
+ {
+  "id": "svc-backup",
+  "kind": "service_account",
+  "department": "it",
+  "privileged": true,
+  "vip": false
+ },
+ {
+  "id": "admin-ops",
+  "kind": "employee",
+  "department": "it",
+  "privileged": true,
+  "vip": false
+ }
+]

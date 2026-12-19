@@ -1,0 +1,80 @@
+[
+ {
+  "id": "host-web-01",
+  "type": "server",
+  "criticality": 2,
+  "crown_jewel": false,
+  "owner": "web-platform",
+  "tags": []
+ },
+ {
+  "id": "host-fin-db-01",
+  "type": "server",
+  "criticality": 5,
+  "crown_jewel": true,
+  "owner": "finance-it",
+  "tags": [
+   "database",
+   "financial-records"
+  ]
+ },
+ {
+  "id": "host-dc-01",
+  "type": "server",
+  "criticality": 5,
+  "crown_jewel": true,
+  "owner": "identity-team",
+  "tags": [
+   "domain-controller"
+  ]
+ },
+ {
+  "id": "laptop-jsmith",
+  "type": "workstation",
+  "criticality": 2,
+  "crown_jewel": false,
+  "owner": "jsmith",
+  "tags": []
+ },
+ {
+  "id": "laptop-ceo",
+  "type": "workstation",
+  "criticality": 3,
+  "crown_jewel": false,
+  "owner": "ceo-lee",
+  "tags": [
+   "executive"
+  ]
+ },
+ {
+  "id": "build-agent-07",
+  "type": "server",
+  "criticality": 2,
+  "crown_jewel": false,
+  "owner": "dev-platform",
+  "tags": [
+   "build",
+   "approved-scanner"
+  ]
+ },
+ {
+  "id": "vuln-scanner-01",
+  "type": "server",
+  "criticality": 2,
+  "crown_jewel": false,
+  "owner": "secops",
+  "tags": [
+   "approved-scanner"
+  ]
+ },
+ {
+  "id": "cloud-bucket-reports",
+  "type": "cloud_resource",
+  "criticality": 4,
+  "crown_jewel": false,
+  "owner": "analytics",
+  "tags": [
+   "object-storage"
+  ]
+ }
+]

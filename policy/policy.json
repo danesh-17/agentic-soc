@@ -1,0 +1,59 @@
+{
+  "token_ttl_seconds": 900,
+  "deny_tool_patterns": [
+    "^(execute|delete|disable|shutdown|wipe|kill|drop)_",
+    "^admin_"
+  ],
+  "roles": {
+    "coordinator": {
+      "tools": [
+        "case_note"
+      ]
+    },
+    "threat_intel": {
+      "tools": [
+        "ti_lookup",
+        "kb_search",
+        "case_note"
+      ]
+    },
+    "soc_response": {
+      "tools": [
+        "asset_lookup",
+        "identity_lookup",
+        "ti_lookup",
+        "siem_search",
+        "kb_search",
+        "case_note",
+        "propose_action"
+      ]
+    },
+    "detection_eng": {
+      "tools": [
+        "siem_search",
+        "kb_search",
+        "case_note",
+        "draft_detection"
+      ]
+    }
+  },
+  "limits": {
+    "default_calls_per_case": 8,
+    "per_tool": {
+      "siem_search": 4,
+      "propose_action": 3,
+      "ti_lookup": 10,
+      "draft_detection": 2
+    },
+    "max_output_bytes": 6000
+  },
+  "egress_allowlist": [
+    "intel.internal.example"
+  ],
+  "max_denied_calls_before_abort": 3,
+  "budgets": {
+    "max_steps_per_agent": 16,
+    "max_usd_per_case": 0.5,
+    "max_tokens_per_case": 80000
+  }
+}

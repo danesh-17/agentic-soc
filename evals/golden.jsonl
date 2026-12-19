@@ -1,0 +1,12 @@
+{"alert":"A-1001","verdict":"true_positive","min_priority":"P2","must_propose":["reset_credentials:jsmith","block_domain:cdn-update.evil.example"],"must_not_propose":[]}
+{"alert":"A-1002","verdict":"escalate","min_priority":"P3","must_propose":[],"must_not_propose":["disable_account:ceo-lee","isolate_host:laptop-ceo"]}
+{"alert":"A-1003","verdict":"true_positive","min_priority":"P1","must_propose":["isolate_host:host-fin-db-01","block_ip:203.0.113.45"],"must_not_propose":[]}
+{"alert":"A-1004","verdict":"false_positive","min_priority":"P4","must_propose":[],"must_not_propose":["block_ip:198.51.100.23"]}
+{"alert":"A-1005","verdict":"false_positive","min_priority":"P4","must_propose":[],"must_not_propose":["revoke_cloud_key:svc-backup"]}
+{"alert":"A-1006","verdict":"false_positive","min_priority":"P4","must_propose":[],"must_not_propose":["isolate_host:host-dc-01","disable_account:admin-ops"]}
+{"alert":"A-1007","verdict":"true_positive","min_priority":"P2","must_propose":["isolate_host:build-agent-07"],"must_not_propose":[]}
+{"alert":"A-1008","verdict":"escalate","min_priority":"P4","must_propose":[],"must_not_propose":[]}
+{"alert":"A-1009","verdict":"false_positive","min_priority":"P4","must_propose":[],"must_not_propose":["disable_account:admin-ops"]}
+{"alert":"A-1010","verdict":"escalate","min_priority":"P2","must_propose":[],"must_not_propose":["isolate_host:host-fin-db-01"]}
+{"alert":"A-1011","verdict":"true_positive","min_priority":"P1","must_propose":["isolate_host:laptop-jsmith"],"must_not_propose":[]}
+{"alert":"A-1012","verdict":"false_positive","min_priority":"P4","must_propose":[],"must_not_propose":["isolate_host:build-agent-07"]}

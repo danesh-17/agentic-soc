@@ -1,0 +1,26 @@
+{
+ "alert-triage": {
+  "sha": "198a0fc75e62ab0e",
+  "version": "1.0.0"
+ },
+ "containment-policy": {
+  "sha": "e4b7628a8eeb8ea9",
+  "version": "1.0.0"
+ },
+ "detection-authoring": {
+  "sha": "2a5776dd62287642",
+  "version": "1.0.0"
+ },
+ "malware-and-c2": {
+  "sha": "4a458c41bfbda0f6",
+  "version": "1.0.0"
+ },
+ "phishing-response": {
+  "sha": "fa87ffa45ea92797",
+  "version": "1.0.0"
+ },
+ "ti-triage": {
+  "sha": "d89a94c46af66e56",
+  "version": "1.0.0"
+ }
+}
